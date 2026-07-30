@@ -1,0 +1,27 @@
+# fal.ai credentials — never commit
+.fal_key
+.fal_admin_key
+
+# Per-project working files and deliverables (regenerable / large)
+work/
+output/
+
+# Brand / topic binary assets (add your own; keep the folder structure)
+brand/assets/**
+!brand/assets/.gitkeep
+
+# Style sample assets (regenerable previews)
+styles/samples/**
+!styles/samples/.gitkeep
+
+# Source material / exports (private — keep out of a public repo)
+*.pdf
+
+# Node dependencies (regenerable via npm install)
+node_modules/
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

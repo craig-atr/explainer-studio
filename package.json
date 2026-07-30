@@ -1,0 +1,7 @@
+{
+  "name": "explainer-studio-html-render",
+  "private": true,
+  "type": "module",
+  "description": "Local $0 HTML/CSS/JS -> MP4 render engine (Playwright + ffmpeg).",
+  "dependencies": { "playwright": "^1.49.0" }
+}

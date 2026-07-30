@@ -1,0 +1,13 @@
+{
+  "bg": "#101826",
+  "fg": "#FFFFFF",
+  "muted": "#8A94A6",
+  "accent": "#F5A623",
+  "title_size": 108,
+  "subtitle_size": 52,
+  "body_size": 76,
+  "heading_size": 72,
+  "lower_title_size": 64,
+  "lower_sub_size": 42,
+  "fade": 0.25
+}

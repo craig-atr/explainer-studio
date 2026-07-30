@@ -1,0 +1,51 @@
+/* Shared look for the clean-motion-graphics style (code-native, $0). */
+:root{
+  --bg0:#0E1116; --bg1:#1B2A4A;          /* dark gradient */
+  --fg:#FFFFFF; --muted:#9AA4B2;
+  --accent:#3DDC97;                        /* mint */
+  --amber:#F5A623;                         /* kinetic-bold accent (scene 09) */
+  --navy:#101826;                          /* kinetic-bold bg (scene 09) */
+  --card:#151B25; --line:#273244;
+  --ok:#3DDC97; --pay:#F5A623;
+  --safe: 96px;                            /* 5% title-safe margin */
+  --font: "Segoe UI", Arial, Helvetica, system-ui, sans-serif;
+}
+*{ margin:0; padding:0; box-sizing:border-box; }
+html,body{ width:1920px; height:1080px; overflow:hidden; }
+body{
+  font-family:var(--font); color:var(--fg);
+  background:
+    radial-gradient(1400px 900px at 78% 12%, rgba(61,220,151,.10), transparent 60%),
+    linear-gradient(135deg, var(--bg0) 0%, #121A2B 55%, var(--bg1) 100%);
+  -webkit-font-smoothing:antialiased;
+}
+.stage{ position:absolute; inset:0; }
+.safe{ position:absolute; left:var(--safe); right:var(--safe); top:54px; bottom:54px; }
+
+/* Typography helpers */
+.h1{ font-size:104px; font-weight:800; letter-spacing:-1.5px; line-height:1.02; }
+.h2{ font-size:76px;  font-weight:800; letter-spacing:-1px;   line-height:1.05; }
+.kicker{ font-size:30px; font-weight:700; letter-spacing:4px; text-transform:uppercase; color:var(--accent); }
+.sub{ font-size:40px; font-weight:500; color:var(--muted); }
+.mono{ font-family:"Cascadia Code","Consolas",monospace; }
+.underline{ height:8px; width:220px; background:var(--accent); border-radius:6px; }
+
+/* Persistent cost meter (top-right, rides every scene) */
+.meter{
+  position:absolute; top:56px; right:96px; display:flex; align-items:center; gap:14px;
+  padding:14px 26px; border:1px solid var(--line); border-radius:999px;
+  background:rgba(20,27,37,.72); backdrop-filter:blur(4px);
+}
+.meter .dot{ width:16px; height:16px; border-radius:50%; background:var(--ok); box-shadow:0 0 18px var(--ok); }
+.meter .lbl{ font-size:26px; color:var(--muted); font-weight:600; letter-spacing:1px; }
+.meter .val{ font-size:40px; font-weight:800; font-variant-numeric:tabular-nums; }
+
+/* Generic building blocks */
+.card{ background:var(--card); border:1px solid var(--line); border-radius:22px; }
+.pill{ display:inline-flex; align-items:center; gap:12px; padding:12px 22px; border-radius:999px;
+  border:1px solid var(--line); background:rgba(20,27,37,.6); font-size:30px; font-weight:600; }
+.tag{ font-size:24px; font-weight:800; padding:6px 16px; border-radius:8px; letter-spacing:.5px; }
+.tag.code{ color:#06231a; background:var(--accent); }
+.tag.ai{ color:#2a1c02; background:var(--amber); }
+.check{ color:var(--accent); }
+.will-fade{ opacity:0; }
